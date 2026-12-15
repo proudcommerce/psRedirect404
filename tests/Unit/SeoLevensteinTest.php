@@ -11,7 +11,7 @@ class SeoLevensteinTest extends TestCase
 {
     use Helper\SaveUrlToDatanbase;
 
-    protected function setUp()
+    protected function setUp(): void
     {
         parent::setUp();
         Registry::getConfig()->init();
@@ -180,7 +180,7 @@ class SeoLevensteinTest extends TestCase
         $this->assertEquals($expect, $actual['targetSeo']);
     }
 
-    protected function tearDown()
+    protected function tearDown(): void
     {
         parent::tearDown();
         Registry::getConfig()->setConfigParam('psRedirect404_status', true);
