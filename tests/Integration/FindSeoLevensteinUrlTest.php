@@ -19,7 +19,7 @@ class FindSeoLevensteinUrlTest extends TestCase
 {
     use Helper\SaveUrlToDatanbase;
 
-    protected function setUp()
+    protected function setUp(): void
     {
         parent::setUp();
         Registry::getConfig()->init();
@@ -86,7 +86,7 @@ class FindSeoLevensteinUrlTest extends TestCase
         $this->assertEquals($expect, $actual);
     }
 
-    protected function tearDown()
+    protected function tearDown(): void
     {
         parent::tearDown();
 

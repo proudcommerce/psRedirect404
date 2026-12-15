@@ -83,7 +83,7 @@ class RedirectSeoCacheTest extends TestCase
         $this->assertEmpty($this->getExpectedException());
     }
 
-    protected function tearDown()
+    protected function tearDown(): void
     {
         parent::tearDown();
 
